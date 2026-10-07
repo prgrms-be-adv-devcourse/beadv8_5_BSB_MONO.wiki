@@ -1,1 +1,5 @@
-Welcome to the beadv8_1_BSB_MONO wiki!
+# beadv8_1_BSB_MONO 위키
+
+크루런 프로젝트 저장소의 공개 위키입니다.
+
+- [개발 규칙](개발-규칙): 브랜치, 커밋, PR 및 코드 컨벤션
